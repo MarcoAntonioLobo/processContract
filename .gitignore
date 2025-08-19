@@ -1,0 +1,66 @@
+# Compiled class files
+
+\*.class
+
+# Logs
+
+\*.log
+
+# Package Files
+
+\*.jar
+\*.war
+\*.ear
+
+# BlueJ files
+
+\*.ctxt
+
+# Mobile Tools for Java (J2ME)
+
+.mtj.tmp/
+
+# NetBeans
+
+nbproject/private/
+build/
+dist/
+nbbuild/
+.nb-gradle/
+
+# Eclipse
+
+.project
+.classpath
+.cproject
+.settings/
+bin/
+
+# IntelliJ IDEA
+
+\*.iml
+\*.iws
+\*.ipr
+.idea/
+
+# VS Code
+
+.vscode/
+
+# Mac OS
+
+.DS\_Store
+
+# Windows
+
+Thumbs.db
+
+# Temporary files
+
+\*.tmp
+\*.swp
+\*\~
+
+# Node modules (if any)
+
+node\_modules/
