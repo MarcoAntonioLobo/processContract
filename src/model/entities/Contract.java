@@ -12,7 +12,7 @@ public class Contract {
 
     public Contract(Integer number, LocalDate date, Double totalValue) {
         if (totalValue < 0) {
-            throw new IllegalArgumentException("Valor do contrato não pode ser negativo");
+            throw new IllegalArgumentException("Contract value cannot be negative");
         }
         this.number = number;
         this.date = date;

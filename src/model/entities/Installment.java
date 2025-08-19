@@ -1,5 +1,4 @@
 package model.entities;
-
 import java.time.LocalDate;
 
 public class Installment {
@@ -8,7 +7,7 @@ public class Installment {
 
     public Installment(LocalDate dueDate, Double amount) {
         if (amount < 0) {
-            throw new IllegalArgumentException("O valor da parcela não pode ser negativo");
+            throw new IllegalArgumentException("Installment amount cannot be negative");
         }
         this.dueDate = dueDate;
         this.amount = amount;
@@ -28,7 +27,7 @@ public class Installment {
 
     public void setAmount(Double amount) {
         if (amount < 0) {
-            throw new IllegalArgumentException("O valor da parcela não pode ser negativo");
+            throw new IllegalArgumentException("Installment amount cannot be negative");
         }
         this.amount = amount;
     }
